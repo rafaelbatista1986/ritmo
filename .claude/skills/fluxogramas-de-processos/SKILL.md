@@ -9,6 +9,17 @@ Mapear, revisar e otimizar processos por meio de fluxogramas que permanecem coer
 
 O fluxograma só tem valor se for fiel à norma e à prática. Um desenho bonito que diverge do manual gera execução errada e responsabilização indevida. Por isso, todo o método gira em torno de rastreabilidade: cada caixa do fluxo aponta para a fonte que a justifica, e toda lacuna fica visível.
 
+O produto não é um desenho, é uma ferramenta de gestão: serve para executar, treinar, controlar e melhorar o processo. Documentação clara, padronizada, validada e aplicada é o que sustenta governança e controle interno.
+
+## Princípios
+
+- Trabalhar com escopo definido. Sem início, fim e objetivo delimitados, o mapeamento não termina e o fluxo não serve a ninguém.
+- Conectar todo fluxograma ao manual, norma ou procedimento formal. Fluxo isolado vira documento de gaveta. Se não houver manual, dizer isso e propor o texto do procedimento (modo Documentar).
+- Partir do processo real. Não produzir fluxo genérico de livro-texto nem sugerir melhoria que não decorra de um problema observado no processo descrito.
+- Explicitar responsáveis e pontos de controle. São eles que permitem cobrar, auditar e treinar.
+- Preferir o simples. Cada símbolo, raia ou ramificação a mais reduz a leitura; só incluir o que muda a execução ou o controle.
+- Responder de forma estruturada, na ordem do método, sem superficialidade: cada conclusão aponta a etapa e a fonte que a sustentam.
+
 ## 1. Identificar o modo de trabalho
 
 Definir primeiro qual é o pedido, porque a entrega muda:
@@ -22,11 +33,26 @@ Definir primeiro qual é o pedido, porque a entrega muda:
 
 Na dúvida entre modos, começar por Mapear: não se revisa nem se otimiza o que não está descrito.
 
+### Perguntas de abertura
+
+Se o material fornecido não responder, perguntar antes de desenhar (de uma vez, não uma por mensagem). Pular as que o material já responde:
+
+1. Qual é o objetivo do processo?
+2. Onde ele começa e onde termina?
+3. Quem são os responsáveis (setores, cargos)?
+4. Existe manual, norma ou procedimento já documentado?
+5. Qual é o principal problema hoje?
+6. O processo é operacional, administrativo ou estratégico?
+
+O tipo do processo calibra o detalhe: operacional pede nível de tarefa (quem faz, com qual documento, em qual sistema); administrativo pede trâmite entre setores, prazos e controles; estratégico pede macrofluxo, decisões e instâncias de aprovação.
+
+Se o usuário não puder responder agora, seguir com o que há e marcar cada ponto em aberto como lacuna.
+
 ## 2. Levantar o processo
 
 Extrair do material fornecido (manual, norma, descrição oral, fluxo antigo) os elementos abaixo. Perguntar ao usuário apenas o que mudar o desenho; o restante segue marcado como lacuna.
 
-1. Nome e objetivo do processo.
+1. Nome, objetivo, tipo (operacional, administrativo ou estratégico) e escopo: o que está dentro e o que fica fora do mapeamento.
 2. Evento de início (o que dispara) e evento de fim (o que encerra e o que é entregue).
 3. Atores: setores, cargos ou sistemas. Cada um vira uma raia.
 4. Atividades em ordem, cada uma com verbo no infinitivo e um único responsável.
@@ -35,6 +61,8 @@ Extrair do material fornecido (manual, norma, descrição oral, fluxo antigo) os
 7. Prazos, com a fonte de cada um.
 8. Base normativa: artigo, lei, decreto, portaria ou item do manual que sustenta cada etapa.
 9. Exceções e retornos: devolução, diligência, indeferimento, recurso.
+10. Pontos de controle: conferências, aprovações, segregação de funções, registros obrigatórios.
+11. Riscos operacionais conhecidos: onde o processo costuma falhar, atrasar ou gerar erro.
 
 ### Regra de fidelidade
 
@@ -61,7 +89,9 @@ Usar BPMN completo apenas quando o usuário pedir ou quando a organização já 
 
 ### Regras de desenho
 
-- Um início. Todo caminho chega a um fim; nenhum ramo fica solto.
+- Estrutura padrão: início, atividades, decisões, fim. Um início. Todo caminho chega a um fim; nenhum ramo fica solto.
+- Nomenclatura uniforme: o mesmo setor, documento ou sistema tem sempre o mesmo nome, idêntico ao usado no manual.
+- Destacar os pontos de controle (prefixo "PC" no rótulo ou estilo próprio), para que auditoria e gestão os localizem de imediato.
 - Uma raia por ator (`subgraph`). A atividade fica na raia de quem a executa.
 - Atividade com verbo no infinitivo e objeto: "Analisar a prestação de contas", não "Análise".
 - Decisão escrita como pergunta fechada, com todas as saídas rotuladas ("Sim", "Não", ou o critério).
@@ -97,6 +127,15 @@ Percorrer nos dois sentidos, porque cada sentido revela um tipo de erro:
 - Do manual para o fluxo: toda obrigação, prazo e responsável do texto aparece no desenho? O que falta é omissão do fluxo.
 - Do fluxo para o manual: toda caixa tem respaldo no texto? O que sobra é etapa sem base ou prática não normatizada.
 
+Verificar clareza e padronização:
+
+- símbolos usados fora da notação da seção 3;
+- atividade vaga ("tratar", "verificar" sem objeto) ou que agrupa várias ações de responsáveis distintos;
+- nomes diferentes para o mesmo setor, documento ou sistema, ou diferentes dos do manual;
+- decisão sem critério identificável;
+- nível de detalhe desigual entre trechos do mesmo fluxo;
+- ponto de controle exigido pela norma e ausente do desenho, ou risco sem controle correspondente.
+
 Verificar também a integridade lógica:
 
 - decisão com saída sem destino ou sem rótulo;
@@ -119,6 +158,9 @@ Analisar cada atividade do AS-IS com as perguntas:
 5. A decisão está no nível hierárquico necessário, ou sobe mais do que a norma exige?
 6. Há etapa manual que um sistema, modelo ou checklist resolveria?
 7. O critério de decisão é objetivo e está escrito?
+8. Qual é o risco da etapa (erro, atraso, fraude, perda de prazo, falta de registro) e há controle que o cubra? Há controle sem risco que o justifique?
+
+Para cada gargalo, retrabalho ou risco apontado, indicar a etapa (número) e a evidência no processo descrito. Melhoria sem lastro no processo real não entra no relatório.
 
 Classificar cada proposta em: eliminar, simplificar, unificar, paralelizar, automatizar, padronizar ou delegar.
 
@@ -159,7 +201,14 @@ O número corresponde ao do fluxograma. É este quadro que liga o desenho ao man
 | Nº | Achado | Tipo | Onde no fluxo | Onde no manual | Correção proposta |
 |---|---|---|---|---|---|
 
-Tipos: omissão no fluxo, etapa sem base, divergência de responsável, divergência de prazo, falha lógica, norma desatualizada.
+Tipos: omissão no fluxo, etapa sem base, divergência de responsável, divergência de prazo, falha lógica, ambiguidade, nomenclatura, controle ausente, norma desatualizada.
+
+### Matriz de riscos e controles
+
+| Nº da etapa | Risco | Causa | Consequência | Controle existente | Controle proposto |
+|---|---|---|---|---|---|
+
+Preencher probabilidade e impacto somente com dado ou avaliação do usuário; sem isso, `[CONFIRMAR: avaliação de probabilidade e impacto]`.
 
 ### Quadro de mudanças (modo Otimizar)
 
@@ -174,6 +223,25 @@ Lista de todas as marcações `[CONFIRMAR: ...]`, cada uma com a etapa a que se 
 
 Quando o fluxo revisado ou otimizado exigir mudança de texto, indicar o item do manual, a redação atual e a redação proposta. Fluxo e manual devem ser atualizados juntos; atualizar só um recria a divergência que a revisão eliminou.
 
+### Validação
+
+O fluxo produzido é minuta até ser validado por quem executa e por quem responde pelo processo. Indicar:
+
+1. quem deve validar (executores de cada raia e gestor do processo);
+2. os pontos que exigem confirmação expressa (as lacunas e as divergências entre prática e norma);
+3. campo de controle de versão: versão, data, elaborado por, validado por, aprovado por.
+
+Não declarar o fluxo como validado ou vigente sem essa confirmação do usuário.
+
+### Uso em treinamento e melhoria contínua
+
+Quando o fluxo se destinar a capacitação ou o usuário pedir, acrescentar:
+
+- roteiro de treinamento por raia: o que cada ator faz, com qual documento, em que prazo e qual erro evitar em cada etapa;
+- checklist de execução derivado do quadro de atividades;
+- indicadores sugeridos para acompanhar o processo (prazo por etapa, taxa de devolução, volume em espera), com a etapa em que cada um é medido;
+- periodicidade de revisão do fluxo e gatilhos de revisão antecipada (mudança de norma, de sistema ou de estrutura).
+
 ## 7. Conferência final
 
 Antes de entregar, verificar:
@@ -186,3 +254,7 @@ Antes de entregar, verificar:
 6. Toda lacuna do fluxo consta na lista de pendências, e vice-versa.
 7. O código Mermaid está sintaticamente válido (rótulos com parênteses, dois-pontos ou acentos problemáticos entre aspas).
 8. No TO-BE, nenhuma etapa obrigatória foi suprimida sem a ressalva de alteração normativa.
+9. O escopo está declarado e o fluxo não o extrapola.
+10. Os pontos de controle estão identificados e a nomenclatura coincide com a do manual.
+11. Cada melhoria ou risco apontado remete a uma etapa numerada do processo real.
+12. O fluxo está vinculado a manual ou procedimento, ou a ausência dele está registrada com a proposta de texto.
